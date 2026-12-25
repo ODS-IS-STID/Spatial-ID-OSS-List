@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T04:57:44.101675Z",
-  "repo_count": 42,
+  "generated_at": "2026-12-25T04:44:24.028551Z",
+  "repo_count": 43,
   "repos": [
     {
       "name": "javascript-sdk",
@@ -413,6 +413,21 @@
       "fork": false,
       "open_issues_count": 2,
       "watchers_count": 1,
+      "forks_count": 0
+    },
+    {
+      "name": "WIN-54-AgentFlow-Spatial-IDE",
+      "full_name": "sonerburak/WIN-54-AgentFlow-Spatial-IDE",
+      "url": "https://github.com/sonerburak/WIN-54-AgentFlow-Spatial-IDE",
+      "description": null,
+      "language": "Kotlin",
+      "stars": 0,
+      "updated_at": "2026-12-24T19:39:10Z",
+      "topics": [],
+      "license": null,
+      "fork": false,
+      "open_issues_count": 0,
+      "watchers_count": 0,
       "forks_count": 0
     },
     {
